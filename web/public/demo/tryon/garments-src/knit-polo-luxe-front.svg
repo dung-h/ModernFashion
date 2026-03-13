@@ -1,0 +1,23 @@
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1080" height="1350" rx="64" fill="#EEE7DA"/>
+  <rect x="136" y="118" width="808" height="1114" rx="40" fill="#F8F3EA" stroke="#D7CCBC" stroke-width="4"/>
+  <g filter="url(#shadow)">
+    <path d="M355 332 453 236h174l98 96 96 79-52 148v421H311V559l-52-148 96-79Z" fill="#20364E"/>
+    <path d="M453 236h174l91 89-73 84-105-79-105 79-73-84 91-89Z" fill="#16273A"/>
+    <path d="M504 335h72l24 33-44 52h-32l-44-52 24-33Z" fill="#E8DFD0"/>
+    <path d="M519 360h42v620h-42z" fill="#182A3E"/>
+    <circle cx="540" cy="440" r="9" fill="#9FB7CF"/>
+    <circle cx="540" cy="518" r="9" fill="#9FB7CF"/>
+    <circle cx="540" cy="596" r="9" fill="#9FB7CF"/>
+    <path d="M311 560 213 670l76 250 98-22-12-274-64-64ZM769 560l98 110-76 250-98-22 12-274 64-64Z" fill="#243B54"/>
+    <path d="M371 506c31 11 64 17 99 17 35 0 69-6 101-17v36c-32 10-66 15-101 15-35 0-69-5-99-15v-36Z" fill="#2B4663"/>
+    <path d="M403 984h274c5 0 9 4 9 9v25H394v-25c0-5 4-9 9-9Z" fill="#182A3E"/>
+  </g>
+  <text x="540" y="1160" text-anchor="middle" fill="#5E4F3B" font-family="Georgia, 'Times New Roman', serif" font-size="42">Knit Polo Luxe</text>
+  <text x="540" y="1208" text-anchor="middle" fill="#8A775E" font-family="Arial, sans-serif" font-size="24" letter-spacing="0.22em">NAVY KNIT / FRONT GARMENT REFERENCE</text>
+  <defs>
+    <filter id="shadow" x="165" y="192" width="750" height="862" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="26" stdDeviation="22" flood-color="#A39178" flood-opacity="0.30"/>
+    </filter>
+  </defs>
+</svg>

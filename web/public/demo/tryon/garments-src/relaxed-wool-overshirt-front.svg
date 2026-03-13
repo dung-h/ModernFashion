@@ -1,0 +1,25 @@
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1080" height="1350" rx="64" fill="#E9E2D8"/>
+  <rect x="136" y="118" width="808" height="1114" rx="40" fill="#F6F1E9" stroke="#D4CABD" stroke-width="4"/>
+  <g filter="url(#shadow)">
+    <path d="M347 312 462 218h156l115 94 93 70-50 165-16 447H320l-16-447-50-165 93-70Z" fill="#3A3A3C"/>
+    <path d="M462 218h156l92 76-79 95-91-63-91 63-79-95 92-76Z" fill="#2A2A2C"/>
+    <path d="M518 319h44v675h-44z" fill="#2A2A2C"/>
+    <circle cx="540" cy="412" r="9" fill="#B8A999"/>
+    <circle cx="540" cy="504" r="9" fill="#B8A999"/>
+    <circle cx="540" cy="596" r="9" fill="#B8A999"/>
+    <circle cx="540" cy="688" r="9" fill="#B8A999"/>
+    <circle cx="540" cy="780" r="9" fill="#B8A999"/>
+    <path d="M393 434h126v166H393zM561 434h126v166H561z" fill="#474749" stroke="#646466" stroke-width="4"/>
+    <path d="M428 434v166M652 434v166" stroke="#6E6E71" stroke-width="4"/>
+    <path d="M304 550 202 662l79 276 103-23-14-302-66-63ZM776 550l102 112-79 276-103-23 14-302 66-63Z" fill="#454547"/>
+    <path d="M394 1001h292v30H394zM696 1001h71v30h-71z" fill="#2E2E30"/>
+  </g>
+  <text x="540" y="1160" text-anchor="middle" fill="#5F5141" font-family="Georgia, 'Times New Roman', serif" font-size="42">Relaxed Wool Overshirt</text>
+  <text x="540" y="1208" text-anchor="middle" fill="#8A7760" font-family="Arial, sans-serif" font-size="24" letter-spacing="0.22em">CHARCOAL WOOL / FRONT GARMENT REFERENCE</text>
+  <defs>
+    <filter id="shadow" x="158" y="174" width="764" height="894" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="26" stdDeviation="22" flood-color="#99856F" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+</svg>

@@ -1,0 +1,26 @@
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1080" height="1350" rx="64" fill="#F6F1E8"/>
+  <rect x="136" y="118" width="808" height="1114" rx="40" fill="#FDFBF7" stroke="#D9CDBB" stroke-width="4"/>
+  <g filter="url(#shadow)">
+    <path d="M359 301 457 206h166l98 95 92 65-45 144-3 475H315V510l-45-144 89-65Z" fill="#FFFDFC"/>
+    <path d="M457 206h166l98 95-71 73-110-76-110 76-71-73 98-95Z" fill="#F3EEE6"/>
+    <path d="m521 298 19-18 19 18v689H521V298Z" fill="#EFE7DA"/>
+    <circle cx="540" cy="386" r="8" fill="#D1C2AF"/>
+    <circle cx="540" cy="464" r="8" fill="#D1C2AF"/>
+    <circle cx="540" cy="542" r="8" fill="#D1C2AF"/>
+    <circle cx="540" cy="620" r="8" fill="#D1C2AF"/>
+    <circle cx="540" cy="698" r="8" fill="#D1C2AF"/>
+    <circle cx="540" cy="776" r="8" fill="#D1C2AF"/>
+    <path d="M317 492 209 602l78 322 107-24-22-408H317ZM763 492l108 110-78 322-107-24 22-408h55Z" fill="#FBF8F1"/>
+    <path d="M406 448h106v139H406zM568 448h106v139H568z" fill="#F7F2EA" stroke="#E2D7C5" stroke-width="4"/>
+    <path d="M452 441h18v145h-18zM610 441h18v145h-18z" fill="#E8DDCC"/>
+    <path d="M403 1008h274c5 0 9 4 9 9v21H394v-21c0-5 4-9 9-9ZM673 1008h89c5 0 9 4 9 9v21h-98v-21c0-5 4-9 9-9Z" fill="#EEE4D5"/>
+  </g>
+  <text x="540" y="1160" text-anchor="middle" fill="#6C5B46" font-family="Georgia, 'Times New Roman', serif" font-size="42">Cotton Oxford Shirt</text>
+  <text x="540" y="1208" text-anchor="middle" fill="#97836C" font-family="Arial, sans-serif" font-size="24" letter-spacing="0.22em">CRISP WHITE / FRONT GARMENT REFERENCE</text>
+  <defs>
+    <filter id="shadow" x="165" y="162" width="750" height="922" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="26" stdDeviation="22" flood-color="#BDAA90" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+</svg>

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "realism-case-01",
+    "userImage": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1080&q=80",
+    "garmentSlug": "cotton-oxford-shirt",
+    "sizeHint": "L",
+    "poseMode": "front",
+    "expectations": "Keep face identity and preserve shirt collar + button line."
+  },
+  {
+    "id": "realism-case-02",
+    "userImage": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1080&q=80",
+    "garmentSlug": "high-rise-straight-jean",
+    "sizeHint": "M",
+    "poseMode": "three-quarter",
+    "expectations": "Jeans silhouette should be coherent around waist and leg seams."
+  },
+  {
+    "id": "realism-case-03",
+    "userImage": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=1080&q=80",
+    "garmentSlug": "denim-utility-jacket",
+    "sizeHint": "XL",
+    "poseMode": "side",
+    "expectations": "Denim jacket texture and pocket placement should remain plausible in side pose."
+  }
+]
